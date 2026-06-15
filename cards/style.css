@@ -1,0 +1,77 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+.outerbox{
+    height: 100%;
+    width: 100%;
+   
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: antiquewhite;
+}
+.box{
+    position: absolute;
+    border-radius: 10px;
+    height: 400px;
+    width: 300px;
+    border: 1px solid black;
+    overflow: hidden;
+}
+#b2{
+    rotate:-7deg ;
+}
+#b3{
+    rotate:-14deg ;
+}
+#b4{
+    rotate:-21deg ;
+}
+#b1 img{
+    height: 400px;
+    width: 300px;
+   object-fit: cover;
+}
+#b2 img{
+    height: 400px;
+ width: 300px;
+ object-fit: cover;
+/* rotate: -7deg; */
+ 
+
+}
+#b3 img{
+/* rotate: -14deg; */
+height: 400px;
+width: 300px;
+object-fit: cover;
+
+ 
+}
+#b4 img{
+/* rotate: -21deg; */
+height: 400px;
+width: 300px;
+object-fit: cover;
+
+ 
+}
+#b1:hover{
+    z-index: 10;
+    
+}
+#b2:hover{
+    z-index: 10;
+}
+#b3:hover{
+    z-index: 10;
+}
+#b4:hover{
+    z-index: 10;
+}
